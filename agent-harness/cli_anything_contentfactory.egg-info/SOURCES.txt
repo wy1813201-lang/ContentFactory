@@ -1,0 +1,11 @@
+setup.py
+cli_anything/contentfactory/__init__.py
+cli_anything/contentfactory/__main__.py
+cli_anything/contentfactory/contentfactory_cli.py
+cli_anything/contentfactory/utils/contentfactory_backend.py
+cli_anything_contentfactory.egg-info/PKG-INFO
+cli_anything_contentfactory.egg-info/SOURCES.txt
+cli_anything_contentfactory.egg-info/dependency_links.txt
+cli_anything_contentfactory.egg-info/entry_points.txt
+cli_anything_contentfactory.egg-info/requires.txt
+cli_anything_contentfactory.egg-info/top_level.txt
